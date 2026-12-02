@@ -9,7 +9,7 @@ Building scalable backend systems & full-stack applications
 ## 👩‍🎓 Education
 
 🎓 **B.Tech, Computer Science & Engineering**  
-Sri Venkateswara University, Tirupati — *2023–Present* (GPA: 8.8)
+Sri Venkateswara University, Tirupati — *2023–2026* (GPA: 8.8)
 
 🎓 **Diploma, DCME**  
 Government Polytechnic for Women, Kadapa — *2020–2023* (GPA: 7.8)
